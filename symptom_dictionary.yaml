@@ -1,0 +1,379 @@
+# =============================================================================
+# CureBay AIC 2026 — Hindi Colloquial Symptom Dictionary
+# =============================================================================
+# Maps how rural Hindi-speaking patients ACTUALLY describe illness to the
+# canonical symptom IDs the model understands.
+#
+# Coverage: Standard Hindi (Devanagari + romanized), rural/dehati variants,
+# and common Indian English healthcare terms ASHA workers use.
+# =============================================================================
+
+fever:
+  keywords: [fever, bukhar, bukhaar, tap, jwar, बुखार, ज्वर]
+  phrases: ["garmi lag rahi hai", "garam ho gaya", "body garam", "tan garam", "tap aa gaya"]
+  priority: 1
+
+high_fever:
+  keywords: ["tej bukhar", "tez bukhar", "high fever", "bahut bukhar", "khub bukhar", "jor ka bukhar"]
+  phrases: ["bahut tej bukhar", "tez bukhar hai", "bahut garmi", "dahkata bukhar"]
+  priority: 2
+
+chills:
+  keywords: [chills, shivering, kanp, kapna, thand, thandi, kanpa, kampkampi, kapkapi, काँप, ठंड]
+  phrases: ["thand lag rahi hai", "kapkapi ho rahi hai", "kanp raha hai", "thar thar", "shareer kanp raha"]
+  priority: 1
+
+sweating:
+  keywords: [sweat, sweating, paseena, pasina, pasine, पसीना]
+  phrases: ["paseena aa raha hai", "khub paseena", "bahut paseena", "paseena nikla"]
+  priority: 1
+
+night_sweats:
+  keywords: ["night sweats", "raat ko paseena"]
+  phrases: ["raat me paseena aata hai", "sone par paseena", "neend me paseena"]
+  priority: 2
+
+fatigue:
+  keywords: [tired, thakan, thaka, thaki, "thaka-haara", थका]
+  phrases: ["thak gaya", "thaki gayi", "thakan ho rahi hai", "energy nahi hai"]
+  priority: 1
+
+weakness:
+  keywords: [weakness, kamjori, kamzori, kamjor, kamzor, durbal, कमज़ोरी, कमजोरी]
+  phrases: ["kamzor lag raha hai", "shakti nahi hai", "khada nahi ho pa raha", "uth nahi pa raha"]
+  priority: 1
+
+weight_loss:
+  keywords: ["weight loss", "vajan kam", "wajan kam", "patla ho gaya", "dubla ho gaya"]
+  phrases: ["patla ho gaya hai", "vajan ghat raha hai", "kamjor ho gaya", "shareer dubla"]
+  priority: 2
+
+loss_of_appetite:
+  keywords: ["no appetite", "bhukh nahi", "bhook nahi", "khane ka man nahi"]
+  phrases: ["bhukh nahi lag rahi", "kuch khane ka man nahi", "bhojan acha nahi lagta"]
+  priority: 1
+
+cough:
+  keywords: [cough, khansi, khasi, khaansi, खांसी]
+  phrases: ["khansi aa rahi hai", "khansi ho rahi", "khaans raha"]
+  priority: 1
+
+dry_cough:
+  keywords: ["dry cough", "sukhi khansi", "sookhi khansi"]
+  phrases: ["sukhi khansi hai", "balgam nahi aata", "bina balgam khansi"]
+  priority: 2
+
+productive_cough:
+  keywords: [phlegm, sputum, balgam, kapha, khankhar]
+  phrases: ["balgam wali khansi", "balgam aa raha hai", "kapha ki khansi", "thuk me balgam"]
+  priority: 2
+
+blood_in_sputum:
+  keywords: ["blood in cough", "khoon ki khansi", "khoon wali khansi"]
+  phrases: ["khansi me khoon", "khoon nikalta hai khansi me", "balgam me khoon", "thuk me khoon"]
+  priority: 3
+
+shortness_of_breath:
+  keywords: ["shortness of breath", saans, dam, dum, swas, साँस]
+  phrases: ["saans phoolti hai", "saans nahi le pa raha", "dum ghut raha", "haph aa rahi hai", "saans lene me dikkat"]
+  priority: 2
+
+fast_breathing:
+  keywords: ["fast breathing", "tez saans", "jaldi saans"]
+  phrases: ["saans tez chal rahi", "jaldi jaldi saans", "saans bahut tez"]
+  priority: 2
+
+chest_pain:
+  keywords: ["chest pain", "chati dard", "chhati dard", "seena dard", "seene me dard", छाती]
+  phrases: ["chati me dard", "seena me dard", "chati me jalan"]
+  priority: 2
+
+crushing_chest_pain:
+  keywords: ["crushing chest pain", "bhari chati dard", "dabakar dard"]
+  phrases: ["chati pe pathar rakha lag raha", "kuchhalne wala dard", "chati dab rahi", "chati par bhari pan"]
+  priority: 3
+
+wheezing:
+  keywords: [wheezing, whistling, seenti, ghargharahat, sansane]
+  phrases: ["saans me seeti ki awaaz", "ghar ghar awaaz", "saans me awaaz"]
+  priority: 2
+
+sore_throat:
+  keywords: ["sore throat", "gala dard", "gale me dard", "gala kharab", गला]
+  phrases: ["gala kharab", "gala me khich-khich", "gale me dard hai", "nigalne me dikkat"]
+  priority: 1
+
+runny_nose:
+  keywords: ["runny nose", naak, sardi, zukam, zukaam, jukam]
+  phrases: ["naak se paani", "naak bah raha hai", "sardi lag gayi", "sardi ho gayi", "naak se paani aa raha"]
+  priority: 1
+
+vomiting:
+  keywords: [vomit, vomiting, ulti, ulta, "ulti-dast", कै, उल्टी]
+  phrases: ["ulti ho rahi hai", "ulta ho gaya", "kai ho rahi", "ulti aa rahi"]
+  priority: 1
+
+nausea:
+  keywords: [nausea, "ji michla", "matha ghum", "jee michla"]
+  phrases: ["ulti jaisa lag raha", "ji michla raha hai", "jee ghabra raha", "matli aa rahi"]
+  priority: 1
+
+diarrhea:
+  keywords: [diarrhea, "loose motion", "loose motions", dast, patla, patli, दस्त]
+  phrases: ["loose motion ho raha hai", "patla pakhana", "dast lag rahi hai", "pet kharab hai", "pakhana patla"]
+  priority: 2
+
+watery_diarrhea:
+  keywords: ["watery stool", "pani jaisa", "paani ki tarah"]
+  phrases: ["pani jaisa pakhana", "ekdum patla pani jaisa", "paani paani dast"]
+  priority: 3
+
+bloody_diarrhea:
+  keywords: ["bloody stool", "blood in stool", "khoon ki dast", "khoon wala dast"]
+  phrases: ["pakhana me khoon", "dast me khoon", "lal pakhana"]
+  priority: 3
+
+rice_water_stool:
+  keywords: ["rice water stool", "chawal ka pani"]
+  phrases: ["chawal ke paani jaisa pakhana", "white watery stool", "chawal ka mand jaisa"]
+  priority: 3
+
+abdominal_pain:
+  keywords: ["stomach pain", "abdominal pain", "pet dard", "pet me dard", "pet darad", पेट]
+  phrases: ["pet me dard ho raha", "pet dukh raha", "pet me jalan", "pet me marod"]
+  priority: 1
+
+constipation:
+  keywords: [constipation, kabz, kabaj, "pakhana nahi", "shauch nahi"]
+  phrases: ["pakhana nahi ho raha", "kabz hai", "peta saaf nahi", "shauch nahi ho raha"]
+  priority: 1
+
+jaundice:
+  keywords: [jaundice, "yellow skin", "yellow eyes", peeli, peelia, peliya, kamala, पीलिया]
+  phrases: ["aankhe peeli", "twacha peeli", "yellow ho gaya", "ankhen peeli ho gayi", "moh peela"]
+  priority: 3
+
+dehydration_signs:
+  keywords: [dehydration, "pani ki kami", "shukhi gala"]
+  phrases: ["pani ki kami ho gayi", "moonh sukha", "shareer me pani nahi"]
+  priority: 2
+
+sunken_eyes:
+  keywords: ["sunken eyes", "ankhen andar", "akhen ghusi"]
+  phrases: ["ankhen andar dhans gayi", "ankhen ghus gayi", "ankhen bhitar gayi"]
+  priority: 3
+
+reduced_urine:
+  keywords: ["no urine", "kam peshab", "peshab nahi", "mootra kam"]
+  phrases: ["peshab nahi aa raha", "kam peshab ho raha", "peshab band ho gayi"]
+  priority: 2
+
+headache:
+  keywords: [headache, "sir dard", "sar dard", "sir me dard", सिर]
+  phrases: ["sir me dard", "sar dukh raha", "matha bhari", "matha dard"]
+  priority: 1
+
+severe_headache:
+  keywords: ["severe headache", "bahut sir dard", "tez sir dard", "khub sir dard"]
+  phrases: ["bahut tez sir dard", "matha phati ja raha", "kabhi nahi hua aisa dard", "sir me bahut dard", "sir bahut dard kar raha", "asahniya dard"]
+  priority: 3
+
+altered_consciousness:
+  keywords: [unconscious, behos, "behoshi", "hosh nahi", achetan, बेहोश]
+  phrases: ["behos ho gaya", "hosh nahi hai", "jagne nahi", "drowsy lag raha", "sust pad gaya", "sust ho gaya"]
+  priority: 3
+
+seizure:
+  keywords: [seizure, fits, mirgi, "fit aaya", khichuni, मिर्गी]
+  phrases: ["fit aaya", "fit pad raha hai", "haath pair akadne lage", "doure aa rahe", "thartharaane laga"]
+  priority: 3
+
+neck_stiffness:
+  keywords: ["stiff neck", "garden akad", "gardan akad", "gala akadna"]
+  phrases: ["garden mod nahi sakte", "neck nahi mudal pa raha", "gardan akad gayi", "gala sakht ho gaya"]
+  priority: 3
+
+facial_droop:
+  keywords: ["face droop", "munh tedha", "chehra tedha"]
+  phrases: ["munh tedha ho gaya", "ek side face latak", "chehra ek taraf", "moh banka ho gaya", "moh latak gaya"]
+  priority: 3
+
+arm_weakness:
+  keywords: ["arm weakness", "haath kamjor", "haath uth nahi", "side weak"]
+  phrases: ["haath uth nahi raha", "ek side kamjor", "left side weak", "right side weak", "haath kaam nahi kar raha", "pair uth nahi raha"]
+  priority: 3
+
+slurred_speech:
+  keywords: ["slurred speech", "tutla bol", "saaf nahi bol", "speech clear nahi"]
+  phrases: ["saaf nahi bol pa raha", "tutla tutla bol", "bolne me dikkat", "shabd nahi nikal raha"]
+  priority: 3
+
+dizziness:
+  keywords: [dizziness, dizzy, chakkar, "matha ghum", "matha ghor", bhrama]
+  phrases: ["chakkar aa raha", "matha ghoom raha", "duniya ghoomti dikh", "sir ghoomne laga"]
+  priority: 1
+
+numbness_patch:
+  keywords: [numbness, "sun-sun", "sunpan"]
+  phrases: ["sun-sun ho raha", "patch me feeling nahi", "feeling nahi aa rahi"]
+  priority: 2
+
+loss_of_sensation:
+  keywords: ["no sensation", "patch me feeling nahi"]
+  phrases: ["chua hua nahi pata chal", "touch nahi feel", "sensation chala gaya"]
+  priority: 3
+
+palpitations:
+  keywords: [palpitations, "dhadkan tez", "dhuk dhuk", "dil tez"]
+  phrases: ["dil tez chal raha", "dhadkan jaldi jaldi", "heart fast chal raha", "dhadkan badi hui"]
+  priority: 1
+
+cold_sweat:
+  keywords: ["cold sweat", "thand paseena", "thanda paseena"]
+  phrases: ["thanda paseena aa raha", "thar thar paseena", "shita paseena"]
+  priority: 3
+
+radiating_arm_pain:
+  keywords: ["arm pain spreading", "haath me dard", "left arm pain", "jaw pain", "kandha dard"]
+  phrases: ["chati ka dard haath me ja raha", "left haath dukh raha", "dard hath tak ja raha", "dard kandhe tak ja raha"]
+  priority: 3
+
+syncope:
+  keywords: [faint, "behos ho gaya", "gir gaya", moorcha]
+  phrases: ["achanak gir gaya", "gir padaa", "behoshi me gir gaya", "passed out"]
+  priority: 3
+
+body_ache:
+  keywords: ["body ache", "badan dard", "ang dard", "shareer dard", "pure body dard"]
+  phrases: ["pure body me dard", "saara badan dard", "shareer me dard", "anga anga dard"]
+  priority: 1
+
+joint_pain:
+  keywords: ["joint pain", "jod dard", "ghutne dard", "ganthi dard"]
+  phrases: ["ghutne me dard", "jod jod me dard", "ganthi me dard", "ghutna dukh raha"]
+  priority: 1
+
+back_pain:
+  keywords: ["back pain", "kamar dard", "peeth dard", "kamar darad"]
+  phrases: ["kamar me dard", "peeche dard", "kamar dukh rahi", "peeth dukh rahi"]
+  priority: 1
+
+muscle_cramps:
+  keywords: [cramps, "maspeshi dard", "tang me kheech"]
+  phrases: ["ped me cramps", "maspeshi kheechi", "pair me cramp"]
+  priority: 2
+
+skin_rash:
+  keywords: [rash, "skin rash", "twacha daag", "chamda daag", "phod", "phoda", "danaa"]
+  phrases: ["twacha pe daag", "lal lal nikla", "phodaa nikla", "skin par dane", "khujli aur dane"]
+  priority: 2
+
+hypopigmented_patch:
+  keywords: ["white patch", "pale patch", "safed daag", "dhabba", "shwet daag"]
+  phrases: ["safed daag pad gaya", "twacha pe halka rang", "patch me color hat gaya", "twacha ka rang fika", "shwet kushta"]
+  priority: 3
+
+skin_ulcer:
+  keywords: [ulcer, "khula ghav", "kshata", "phod gala"]
+  phrases: ["khula ghav", "open sore", "ghav nahi bhar raha", "kshata gehri"]
+  priority: 2
+
+wound:
+  keywords: [wound, cut, "ghav", "ghaav", "chot", "kata gaya"]
+  phrases: ["haath kat gaya", "chot lagi", "ghav ho gaya", "ghav banaa hai"]
+  priority: 1
+
+swelling:
+  keywords: [swelling, "sujan", "soojan", "phula", "phule", सूजन]
+  phrases: ["sujan aa gayi", "phula gaya", "haath phul gaya", "pair phula", "shareer me sujan"]
+  priority: 1
+
+bleeding_gums:
+  keywords: ["bleeding gums", "gum se khoon", "muh se khoon", "danto se khoon"]
+  phrases: ["masudo se khoon aa raha", "munh se khoon", "danto se khoon", "naak se bhi khoon"]
+  priority: 3
+
+petechiae:
+  keywords: ["red spots", "lal daag", "lal lal point"]
+  phrases: ["twacha pe lal lal spot", "small red dots", "lal lal chhote dane"]
+  priority: 3
+
+bite_mark:
+  keywords: [bite, "katne ka nishan", "saap kata", "saanp kata", "kutta kata"]
+  phrases: ["saap kata hai", "saanp ne kata", "kutta ne kata", "bite mark dikha", "kaata ka nishan"]
+  priority: 3
+
+burning_urination:
+  keywords: ["burning urination", "peshab me jalan", "peshab dard"]
+  phrases: ["peshab karte time jalan", "peshab me jalan ho rahi", "peshab karne me dard"]
+  priority: 2
+
+frequent_urination:
+  keywords: ["frequent urination", "baar baar peshab", "ghan ghan peshab"]
+  phrases: ["baar baar peshab aa raha", "thodi thodi der me peshab", "raat ko bahut baar peshab"]
+  priority: 1
+
+dark_urine:
+  keywords: ["dark urine", "lal peshab", "kala peshab", "cola colour"]
+  phrases: ["peshab ka rang gehra", "lal jaisa peshab", "chai jaisa peshab", "peshab ka rang badal gaya"]
+  priority: 3
+
+blood_in_urine:
+  keywords: ["blood in urine", "peshab me khoon"]
+  phrases: ["peshab me khoon dikh raha", "lal peshab khoon wala"]
+  priority: 3
+
+poor_feeding:
+  keywords: ["not feeding", "doodh nahi pi", "stana nahi"]
+  phrases: ["bachcha doodh nahi pi raha", "feed nahi le raha", "bachcha doodh chhod raha"]
+  priority: 2
+
+lethargy_infant:
+  keywords: ["baby lethargic", "bachcha sust", "bachcha jagne nahi"]
+  phrases: ["bachcha bilkul sust hai", "bachcha ro nahi raha", "bachcha hil nahi raha", "baby unresponsive"]
+  priority: 3
+
+yellow_skin_newborn:
+  keywords: ["newborn jaundice", "naya bachcha peeli", "shishu peelia"]
+  phrases: ["newborn ki skin peeli", "naya bachcha yellow", "naye bachche ki ankhen peeli"]
+  priority: 3
+
+vaginal_bleeding:
+  keywords: ["vaginal bleeding", "garbhini khoon", "garbhavasta khoon"]
+  phrases: ["pregnancy me khoon aa raha", "yoni se khoon", "garbhini hai khoon aa raha", "khoon aa raha hai garbhini", "garbhavasta me khoon", "pregnant hai khoon"]
+  priority: 3
+
+vision_problems:
+  keywords: ["blurred vision", "dhundhla", "saaf nahi dikh", "drushti dosha"]
+  phrases: ["saaf nahi dikh raha", "ankhen dhundhli", "dikhna kam ho gaya", "ankhe se nahi dikh raha"]
+  priority: 2
+
+eye_redness:
+  keywords: ["red eye", "ankhe lal", "netra lal"]
+  phrases: ["ankhe lal ho gayi", "ankhen lal hain"]
+  priority: 1
+
+ear_pain:
+  keywords: ["ear pain", "kaan dard", "karna dard"]
+  phrases: ["kaan me dard", "kaan dukh raha"]
+  priority: 1
+
+ear_discharge:
+  keywords: ["ear discharge", "kaan se paani", "kaan bahna"]
+  phrases: ["kaan se paani aa raha", "kaan se kuch nikal raha"]
+  priority: 2
+
+# =============================================================================
+# NEGATION / META
+# =============================================================================
+__negation_words__:
+  - "no"
+  - "not"
+  - "nahi"
+  - "nahin"
+  - "nai"
+  - "kuch nahi"
+  - "kabhi nahi"
+  - "नहीं"
+
+__window_size__: 4

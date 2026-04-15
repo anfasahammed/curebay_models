@@ -1,0 +1,970 @@
+{
+  "malaria": {
+    "symptom_probs": {
+      "fever": 0.98,
+      "high_fever": 0.85,
+      "chills": 0.92,
+      "sweating": 0.88,
+      "headache": 0.7,
+      "body_ache": 0.65,
+      "vomiting": 0.45,
+      "fatigue": 0.75,
+      "nausea": 0.4,
+      "loss_of_appetite": 0.5
+    },
+    "vitals": {
+      "temp_c": [
+        38.5,
+        41.0
+      ],
+      "pulse_bpm": [
+        95,
+        135
+      ],
+      "hb_gdl": [
+        9,
+        12
+      ]
+    },
+    "age_dist": [
+      2,
+      70,
+      25
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "altered_consciousness",
+      "seizure",
+      "jaundice",
+      "dark_urine"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.09,
+    "source": "NVBDCP National Framework for Malaria Elimination"
+  },
+  "dengue": {
+    "symptom_probs": {
+      "fever": 0.97,
+      "high_fever": 0.8,
+      "severe_headache": 0.7,
+      "body_ache": 0.85,
+      "joint_pain": 0.75,
+      "skin_rash": 0.5,
+      "nausea": 0.55,
+      "vomiting": 0.45,
+      "petechiae": 0.25,
+      "bleeding_gums": 0.1
+    },
+    "vitals": {
+      "temp_c": [
+        38.5,
+        40.5
+      ],
+      "pulse_bpm": [
+        90,
+        120
+      ]
+    },
+    "age_dist": [
+      5,
+      60,
+      22
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "bleeding_gums",
+      "petechiae",
+      "severe_headache",
+      "altered_consciousness"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.05,
+    "source": "NVBDCP Dengue National Guidelines 2014"
+  },
+  "typhoid": {
+    "symptom_probs": {
+      "fever": 0.95,
+      "abdominal_pain": 0.6,
+      "headache": 0.65,
+      "weakness": 0.7,
+      "loss_of_appetite": 0.7,
+      "constipation": 0.4,
+      "diarrhea": 0.3,
+      "dry_cough": 0.25
+    },
+    "vitals": {
+      "temp_c": [
+        38.0,
+        40.0
+      ],
+      "pulse_bpm": [
+        75,
+        100
+      ]
+    },
+    "age_dist": [
+      5,
+      45,
+      18
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "altered_consciousness",
+      "abdominal_pain"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.06,
+    "source": "ICMR Enteric Fever Treatment Guidelines"
+  },
+  "tuberculosis": {
+    "symptom_probs": {
+      "cough": 0.95,
+      "productive_cough": 0.7,
+      "blood_in_sputum": 0.25,
+      "night_sweats": 0.75,
+      "weight_loss": 0.8,
+      "fatigue": 0.7,
+      "fever": 0.6,
+      "chest_pain": 0.3,
+      "loss_of_appetite": 0.65
+    },
+    "vitals": {
+      "temp_c": [
+        37.5,
+        38.8
+      ],
+      "hb_gdl": [
+        9,
+        12
+      ],
+      "resp_rate": [
+        18,
+        24
+      ]
+    },
+    "age_dist": [
+      15,
+      65,
+      35
+    ],
+    "sex_skew": 0.45,
+    "red_flags": [
+      "blood_in_sputum",
+      "shortness_of_breath"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.07,
+    "source": "RNTCP / NTEP Technical Guidelines India"
+  },
+  "cholera": {
+    "symptom_probs": {
+      "watery_diarrhea": 0.99,
+      "rice_water_stool": 0.8,
+      "vomiting": 0.85,
+      "dehydration_signs": 0.95,
+      "muscle_cramps": 0.7,
+      "sunken_eyes": 0.8,
+      "reduced_urine": 0.75,
+      "weakness": 0.85,
+      "abdominal_pain": 0.3
+    },
+    "vitals": {
+      "pulse_bpm": [
+        100,
+        140
+      ],
+      "sbp_mmhg": [
+        80,
+        100
+      ],
+      "dbp_mmhg": [
+        50,
+        65
+      ],
+      "temp_c": [
+        36.0,
+        37.2
+      ]
+    },
+    "age_dist": [
+      1,
+      70,
+      15
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "severe_dehydration",
+      "altered_consciousness",
+      "reduced_urine"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.03,
+    "source": "WHO Cholera Guidelines + IDSP/MoHFW outbreak protocols"
+  },
+  "acute_diarrhea": {
+    "symptom_probs": {
+      "diarrhea": 0.98,
+      "abdominal_pain": 0.55,
+      "nausea": 0.45,
+      "vomiting": 0.35,
+      "fever": 0.3,
+      "dehydration_signs": 0.4,
+      "weakness": 0.55
+    },
+    "vitals": {
+      "temp_c": [
+        36.8,
+        38.5
+      ],
+      "pulse_bpm": [
+        80,
+        105
+      ]
+    },
+    "age_dist": [
+      0,
+      70,
+      8
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "bloody_diarrhea",
+      "severe_dehydration",
+      "altered_consciousness",
+      "lethargy_infant"
+    ],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.1,
+    "source": "WHO IMCI Diarrhea Management"
+  },
+  "pneumonia": {
+    "symptom_probs": {
+      "cough": 0.92,
+      "fever": 0.85,
+      "fast_breathing": 0.8,
+      "chest_indrawing": 0.6,
+      "shortness_of_breath": 0.7,
+      "chest_pain": 0.4,
+      "productive_cough": 0.55,
+      "fatigue": 0.55
+    },
+    "vitals": {
+      "temp_c": [
+        38.0,
+        40.0
+      ],
+      "resp_rate": [
+        28,
+        45
+      ],
+      "spo2_pct": [
+        85,
+        94
+      ],
+      "pulse_bpm": [
+        95,
+        130
+      ]
+    },
+    "age_dist": [
+      0,
+      80,
+      5
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "chest_indrawing",
+      "spo2_low",
+      "altered_consciousness",
+      "cyanosis"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.08,
+    "source": "WHO IMCI Pneumonia Classification"
+  },
+  "viral_fever_uri": {
+    "symptom_probs": {
+      "fever": 0.9,
+      "runny_nose": 0.7,
+      "sore_throat": 0.65,
+      "cough": 0.55,
+      "body_ache": 0.55,
+      "headache": 0.45,
+      "fatigue": 0.5
+    },
+    "vitals": {
+      "temp_c": [
+        37.8,
+        39.2
+      ]
+    },
+    "age_dist": [
+      0,
+      80,
+      15
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.12,
+    "source": "Standard Primary Care Guidelines"
+  },
+  "chikungunya": {
+    "symptom_probs": {
+      "fever": 0.95,
+      "joint_pain": 0.95,
+      "body_ache": 0.8,
+      "skin_rash": 0.5,
+      "headache": 0.55,
+      "fatigue": 0.7
+    },
+    "vitals": {
+      "temp_c": [
+        38.2,
+        40.0
+      ]
+    },
+    "age_dist": [
+      10,
+      70,
+      30
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.02,
+    "source": "NVBDCP Chikungunya Guidelines"
+  },
+  "scrub_typhus": {
+    "symptom_probs": {
+      "fever": 0.97,
+      "headache": 0.7,
+      "body_ache": 0.65,
+      "skin_rash": 0.35,
+      "wound": 0.4,
+      "weakness": 0.7,
+      "loss_of_appetite": 0.55
+    },
+    "vitals": {
+      "temp_c": [
+        38.5,
+        40.5
+      ],
+      "pulse_bpm": [
+        95,
+        120
+      ]
+    },
+    "age_dist": [
+      10,
+      65,
+      30
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "altered_consciousness",
+      "shortness_of_breath",
+      "jaundice"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.02,
+    "source": "ICMR Scrub Typhus Treatment Guidelines"
+  },
+  "japanese_encephalitis": {
+    "symptom_probs": {
+      "high_fever": 0.95,
+      "severe_headache": 0.85,
+      "altered_consciousness": 0.8,
+      "seizure": 0.6,
+      "neck_stiffness": 0.55,
+      "vomiting": 0.6
+    },
+    "vitals": {
+      "temp_c": [
+        39.0,
+        41.0
+      ],
+      "pulse_bpm": [
+        100,
+        140
+      ]
+    },
+    "age_dist": [
+      1,
+      15,
+      7
+    ],
+    "sex_skew": 0.45,
+    "red_flags": [
+      "altered_consciousness",
+      "seizure",
+      "neck_stiffness"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.01,
+    "source": "NVBDCP JE Programme"
+  },
+  "leprosy": {
+    "symptom_probs": {
+      "hypopigmented_patch": 0.95,
+      "loss_of_sensation": 0.9,
+      "numbness_patch": 0.8,
+      "skin_ulcer": 0.25,
+      "weakness": 0.2
+    },
+    "vitals": {},
+    "age_dist": [
+      10,
+      60,
+      30
+    ],
+    "sex_skew": 0.4,
+    "red_flags": [],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.02,
+    "source": "NLEP Operational Guidelines + WHO Leprosy Classification"
+  },
+  "filariasis": {
+    "symptom_probs": {
+      "swelling": 0.9,
+      "fever": 0.45,
+      "body_ache": 0.35,
+      "skin_rash": 0.2
+    },
+    "vitals": {
+      "temp_c": [
+        36.8,
+        38.5
+      ]
+    },
+    "age_dist": [
+      15,
+      70,
+      40
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.015,
+    "source": "NVBDCP ELF Programme"
+  },
+  "sickle_cell_crisis": {
+    "symptom_probs": {
+      "body_ache": 0.9,
+      "joint_pain": 0.85,
+      "back_pain": 0.7,
+      "abdominal_pain": 0.55,
+      "fatigue": 0.85,
+      "jaundice": 0.6,
+      "shortness_of_breath": 0.35,
+      "swelling": 0.3
+    },
+    "vitals": {
+      "hb_gdl": [
+        5.5,
+        8.5
+      ],
+      "pulse_bpm": [
+        95,
+        130
+      ],
+      "temp_c": [
+        36.8,
+        38.5
+      ]
+    },
+    "age_dist": [
+      2,
+      40,
+      12
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "shortness_of_breath",
+      "altered_consciousness",
+      "chest_pain"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.03,
+    "source": "ICMR Sickle Cell Anaemia National Programme"
+  },
+  "snakebite": {
+    "symptom_probs": {
+      "bite_mark": 0.95,
+      "swelling": 0.85,
+      "body_ache": 0.5,
+      "vomiting": 0.45,
+      "bleeding_gums": 0.25,
+      "altered_consciousness": 0.2,
+      "shortness_of_breath": 0.15,
+      "dark_urine": 0.25,
+      "slurred_speech": 0.1
+    },
+    "vitals": {
+      "pulse_bpm": [
+        95,
+        140
+      ],
+      "sbp_mmhg": [
+        85,
+        120
+      ]
+    },
+    "age_dist": [
+      5,
+      65,
+      28
+    ],
+    "sex_skew": 0.4,
+    "red_flags": [
+      "bleeding_gums",
+      "altered_consciousness",
+      "shortness_of_breath",
+      "dark_urine"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.02,
+    "source": "National Snakebite Management Protocol, MoHFW 2017"
+  },
+  "acute_mi": {
+    "symptom_probs": {
+      "crushing_chest_pain": 0.9,
+      "radiating_arm_pain": 0.7,
+      "cold_sweat": 0.75,
+      "shortness_of_breath": 0.65,
+      "nausea": 0.5,
+      "palpitations": 0.45,
+      "syncope": 0.2
+    },
+    "vitals": {
+      "pulse_bpm": [
+        55,
+        120
+      ],
+      "sbp_mmhg": [
+        90,
+        170
+      ],
+      "spo2_pct": [
+        90,
+        98
+      ]
+    },
+    "age_dist": [
+      35,
+      85,
+      60
+    ],
+    "sex_skew": 0.35,
+    "red_flags": [
+      "crushing_chest_pain",
+      "radiating_arm_pain",
+      "cold_sweat",
+      "syncope"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.015,
+    "source": "ICMR Cardiovascular Disease Guidelines"
+  },
+  "stroke": {
+    "symptom_probs": {
+      "facial_droop": 0.75,
+      "arm_weakness": 0.8,
+      "slurred_speech": 0.7,
+      "altered_consciousness": 0.4,
+      "severe_headache": 0.3,
+      "vision_problems": 0.25,
+      "dizziness": 0.35
+    },
+    "vitals": {
+      "sbp_mmhg": [
+        150,
+        210
+      ],
+      "dbp_mmhg": [
+        95,
+        125
+      ],
+      "pulse_bpm": [
+        70,
+        110
+      ]
+    },
+    "age_dist": [
+      45,
+      90,
+      65
+    ],
+    "sex_skew": 0.45,
+    "red_flags": [
+      "facial_droop",
+      "arm_weakness",
+      "slurred_speech",
+      "altered_consciousness"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.012,
+    "source": "Indian Stroke Association Guidelines"
+  },
+  "heat_stroke": {
+    "symptom_probs": {
+      "high_fever": 0.9,
+      "altered_consciousness": 0.6,
+      "headache": 0.65,
+      "nausea": 0.5,
+      "vomiting": 0.35,
+      "seizure": 0.15,
+      "weakness": 0.75
+    },
+    "vitals": {
+      "temp_c": [
+        40.0,
+        42.0
+      ],
+      "pulse_bpm": [
+        110,
+        150
+      ],
+      "sbp_mmhg": [
+        85,
+        110
+      ]
+    },
+    "age_dist": [
+      5,
+      85,
+      40
+    ],
+    "sex_skew": 0.45,
+    "red_flags": [
+      "altered_consciousness",
+      "seizure",
+      "high_fever"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.01,
+    "source": "NDMA Heat Wave Guidelines India"
+  },
+  "type2_diabetes_uncontrolled": {
+    "symptom_probs": {
+      "frequent_urination": 0.8,
+      "fatigue": 0.7,
+      "weight_loss": 0.45,
+      "vision_problems": 0.35,
+      "weakness": 0.55,
+      "numbness_patch": 0.25,
+      "wound": 0.2
+    },
+    "vitals": {
+      "hba1c_pct": [
+        7.5,
+        13.0
+      ],
+      "random_glucose": [
+        220,
+        450
+      ],
+      "sbp_mmhg": [
+        125,
+        160
+      ]
+    },
+    "age_dist": [
+      30,
+      80,
+      55
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "altered_consciousness",
+      "shortness_of_breath"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.05,
+    "source": "ICMR Diabetes Guidelines + NPCDCS"
+  },
+  "hypertension_uncontrolled": {
+    "symptom_probs": {
+      "headache": 0.55,
+      "dizziness": 0.45,
+      "palpitations": 0.3,
+      "chest_pain": 0.2,
+      "vision_problems": 0.2
+    },
+    "vitals": {
+      "sbp_mmhg": [
+        160,
+        210
+      ],
+      "dbp_mmhg": [
+        100,
+        125
+      ],
+      "pulse_bpm": [
+        75,
+        105
+      ]
+    },
+    "age_dist": [
+      35,
+      85,
+      55
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "severe_headache",
+      "vision_problems",
+      "chest_pain",
+      "altered_consciousness"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.07,
+    "source": "ICMR-NCD Hypertension Guidelines / NPCDCS"
+  },
+  "iron_deficiency_anemia": {
+    "symptom_probs": {
+      "fatigue": 0.85,
+      "weakness": 0.8,
+      "shortness_of_breath": 0.35,
+      "palpitations": 0.3,
+      "dizziness": 0.4,
+      "headache": 0.35
+    },
+    "vitals": {
+      "hb_gdl": [
+        5.5,
+        10.5
+      ],
+      "pulse_bpm": [
+        85,
+        115
+      ]
+    },
+    "age_dist": [
+      10,
+      55,
+      25
+    ],
+    "sex_skew": 0.75,
+    "red_flags": [
+      "shortness_of_breath",
+      "chest_pain",
+      "syncope"
+    ],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.1,
+    "source": "Anemia Mukt Bharat / MoHFW"
+  },
+  "copd_exacerbation": {
+    "symptom_probs": {
+      "shortness_of_breath": 0.95,
+      "cough": 0.85,
+      "wheezing": 0.75,
+      "productive_cough": 0.7,
+      "chest_pain": 0.3,
+      "fatigue": 0.6
+    },
+    "vitals": {
+      "spo2_pct": [
+        82,
+        92
+      ],
+      "resp_rate": [
+        22,
+        34
+      ],
+      "pulse_bpm": [
+        90,
+        125
+      ]
+    },
+    "age_dist": [
+      45,
+      85,
+      62
+    ],
+    "sex_skew": 0.4,
+    "red_flags": [
+      "altered_consciousness",
+      "spo2_low",
+      "cyanosis"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.04,
+    "source": "ICMR COPD Guidelines / GOLD India"
+  },
+  "severe_pneumonia_child": {
+    "symptom_probs": {
+      "cough": 0.95,
+      "fast_breathing": 0.95,
+      "chest_indrawing": 0.9,
+      "fever": 0.8,
+      "poor_feeding": 0.7,
+      "lethargy_infant": 0.55
+    },
+    "vitals": {
+      "resp_rate": [
+        50,
+        75
+      ],
+      "spo2_pct": [
+        80,
+        92
+      ],
+      "temp_c": [
+        38.0,
+        40.0
+      ]
+    },
+    "age_dist": [
+      0,
+      5,
+      1
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "chest_indrawing",
+      "lethargy_infant",
+      "spo2_low"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.03,
+    "source": "WHO IMCI Severe Pneumonia"
+  },
+  "neonatal_jaundice": {
+    "symptom_probs": {
+      "yellow_skin_newborn": 0.98,
+      "poor_feeding": 0.55,
+      "lethargy_infant": 0.5
+    },
+    "vitals": {},
+    "age_dist": [
+      0,
+      1,
+      0
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "lethargy_infant",
+      "poor_feeding",
+      "seizure"
+    ],
+    "default_triage": "urgent",
+    "prevalence_odisha": 0.02,
+    "source": "WHO IMCI Newborn Care"
+  },
+  "severe_dehydration_child": {
+    "symptom_probs": {
+      "diarrhea": 0.95,
+      "vomiting": 0.65,
+      "sunken_eyes": 0.9,
+      "lethargy_infant": 0.75,
+      "reduced_urine": 0.85,
+      "dehydration_signs": 0.95,
+      "poor_feeding": 0.6
+    },
+    "vitals": {
+      "pulse_bpm": [
+        120,
+        160
+      ],
+      "sbp_mmhg": [
+        70,
+        90
+      ],
+      "resp_rate": [
+        35,
+        55
+      ]
+    },
+    "age_dist": [
+      0,
+      5,
+      2
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "lethargy_infant",
+      "altered_consciousness",
+      "sunken_eyes"
+    ],
+    "default_triage": "emergency",
+    "prevalence_odisha": 0.025,
+    "source": "WHO IMCI Plan C Dehydration"
+  },
+  "gastritis": {
+    "symptom_probs": {
+      "abdominal_pain": 0.9,
+      "nausea": 0.6,
+      "vomiting": 0.35,
+      "loss_of_appetite": 0.5
+    },
+    "vitals": {},
+    "age_dist": [
+      15,
+      70,
+      35
+    ],
+    "sex_skew": 0.5,
+    "red_flags": [
+      "bloody_diarrhea",
+      "altered_consciousness"
+    ],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.06,
+    "source": "Standard Primary Care Guidelines"
+  },
+  "uti": {
+    "symptom_probs": {
+      "burning_urination": 0.9,
+      "frequent_urination": 0.8,
+      "abdominal_pain": 0.4,
+      "fever": 0.35,
+      "blood_in_urine": 0.15
+    },
+    "vitals": {
+      "temp_c": [
+        37.2,
+        38.8
+      ]
+    },
+    "age_dist": [
+      15,
+      75,
+      32
+    ],
+    "sex_skew": 0.8,
+    "red_flags": [
+      "back_pain",
+      "high_fever",
+      "vomiting"
+    ],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.04,
+    "source": "ICMR UTI Management Guidelines"
+  },
+  "migraine": {
+    "symptom_probs": {
+      "severe_headache": 0.9,
+      "nausea": 0.55,
+      "vomiting": 0.25,
+      "vision_problems": 0.3
+    },
+    "vitals": {},
+    "age_dist": [
+      15,
+      55,
+      30
+    ],
+    "sex_skew": 0.7,
+    "red_flags": [
+      "altered_consciousness",
+      "facial_droop",
+      "arm_weakness",
+      "neck_stiffness"
+    ],
+    "default_triage": "normal",
+    "prevalence_odisha": 0.03,
+    "source": "Indian Headache Society Guidelines"
+  }
+}

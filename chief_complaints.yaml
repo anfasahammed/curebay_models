@@ -1,0 +1,330 @@
+# =============================================================================
+# CureBay AIC 2026 — Chief Complaint → Symptom Chips Mapping
+# =============================================================================
+# Progressive disclosure UX: ASHA worker taps ONE big icon → sees only
+# 6-12 relevant symptom chips → answers 3-5 red-flag Y/N questions.
+# Total taps: ~15. Total time: 60-90 seconds.
+# =============================================================================
+
+complaints:
+
+  # ----------------------------------------------------------------------- 1
+  fever:
+    icon: "🤒"
+    label: "Fever / feeling hot"
+    label_translations:
+      hi: "बुखार / गर्मी लगना"
+      od: "ଜ୍ୱର / ଗରମ ଲାଗୁଛି"
+      bn: "জ্বর / গরম লাগছে"
+    voice_keywords: [fever, hot, bukhar, jwar, jwara, garmi, tap]
+    ask_about_pregnancy: true
+    ask_about_child_age: true
+    primary_chips:
+      - {id: high_fever,   label: "Very high fever (>39°C)"}
+      - {id: chills,       label: "Chills / shivering"}
+      - {id: sweating,     label: "Sweating a lot"}
+      - {id: body_ache,    label: "Body ache"}
+      - {id: headache,     label: "Headache"}
+      - {id: vomiting,     label: "Vomiting"}
+      - {id: cough,        label: "Cough"}
+      - {id: skin_rash,    label: "Skin rash"}
+      - {id: joint_pain,   label: "Joint pain"}
+      - {id: night_sweats, label: "Night sweats (>2 weeks)"}
+    red_flags:
+      - {id: altered_consciousness, label: "Drowsy or unconscious?"}
+      - {id: seizure,               label: "Had a seizure / fits?"}
+      - {id: neck_stiffness,        label: "Neck stiff / can't bend?"}
+      - {id: bleeding_gums,         label: "Bleeding from gums or nose?"}
+      - {id: jaundice,              label: "Yellow eyes or skin?"}
+
+  # ----------------------------------------------------------------------- 2
+  respiratory:
+    icon: "🤧"
+    label: "Cough / breathing problem"
+    label_translations:
+      hi: "खांसी / सांस की समस्या"
+      od: "କାଶ / ନିଶ୍ୱାସ ସମସ୍ୟା"
+      bn: "কাশি / শ্বাসকষ্ট"
+    voice_keywords: [cough, khansi, kaf, kasi, breathing, saans, dam, chest]
+    ask_about_child_age: true
+    primary_chips:
+      - {id: cough,               label: "Cough"}
+      - {id: productive_cough,    label: "Cough with phlegm"}
+      - {id: dry_cough,           label: "Dry cough"}
+      - {id: blood_in_sputum,     label: "Blood in cough"}
+      - {id: shortness_of_breath, label: "Shortness of breath"}
+      - {id: fast_breathing,      label: "Fast breathing"}
+      - {id: chest_pain,          label: "Chest pain"}
+      - {id: wheezing,            label: "Wheezing / whistling sound"}
+      - {id: sore_throat,         label: "Sore throat"}
+      - {id: runny_nose,          label: "Runny nose"}
+      - {id: fever,               label: "Fever (along with this)"}
+      - {id: night_sweats,        label: "Night sweats"}
+      - {id: weight_loss,         label: "Weight loss (>2 weeks)"}
+    red_flags:
+      - {id: chest_indrawing,       label: "Chest sucking inward (child)?"}
+      - {id: cyanosis,              label: "Bluish lips or fingertips?"}
+      - {id: altered_consciousness, label: "Drowsy / confused?"}
+      - {id: spo2_low,              label: "SpO2 below 90% (if measured)?"}
+      - {id: crushing_chest_pain,   label: "Crushing chest pain?"}
+
+  # ----------------------------------------------------------------------- 3
+  gi:
+    icon: "🤢"
+    label: "Stomach problem"
+    label_translations:
+      hi: "पेट की समस्या"
+      od: "ପେଟ ସମସ୍ୟା"
+      bn: "পেটের সমস্যা"
+    voice_keywords: [stomach, pet, ulti, bami, loose, motion, diarrhea, dast, jaada]
+    ask_about_pregnancy: true
+    ask_about_child_age: true
+    primary_chips:
+      - {id: diarrhea,         label: "Loose motions / diarrhea"}
+      - {id: watery_diarrhea,  label: "Very watery stools"}
+      - {id: bloody_diarrhea,  label: "Blood in stool"}
+      - {id: rice_water_stool, label: "Rice-water like stool"}
+      - {id: vomiting,         label: "Vomiting"}
+      - {id: nausea,           label: "Nausea / feeling sick"}
+      - {id: abdominal_pain,   label: "Stomach pain"}
+      - {id: constipation,     label: "Constipation"}
+      - {id: jaundice,         label: "Yellow eyes / skin"}
+      - {id: loss_of_appetite, label: "No appetite"}
+      - {id: fever,            label: "Fever (along with this)"}
+    red_flags:
+      - {id: dehydration_signs,     label: "Sunken eyes, no urine for 6h?"}
+      - {id: lethargy_infant,       label: "Child very sleepy / floppy?"}
+      - {id: altered_consciousness, label: "Adult drowsy / confused?"}
+      - {id: severe_dehydration,    label: "Skin pinch goes back slowly?"}
+      - {id: bloody_diarrhea,       label: "Blood in vomit or stool?"}
+
+  # ----------------------------------------------------------------------- 4
+  pain:
+    icon: "🤕"
+    label: "Pain anywhere"
+    label_translations:
+      hi: "कहीं दर्द"
+      od: "କେଉଁଠି ଯନ୍ତ୍ରଣା"
+      bn: "কোথাও ব্যথা"
+    voice_keywords: [pain, dard, dukha, byatha, headache, sir, chest, chati, kamar, back]
+    primary_chips:
+      - {id: headache,            label: "Headache"}
+      - {id: severe_headache,     label: "Severe / worst headache ever"}
+      - {id: chest_pain,          label: "Chest pain"}
+      - {id: crushing_chest_pain, label: "Crushing chest pain"}
+      - {id: radiating_arm_pain,  label: "Pain spreading to arm/jaw"}
+      - {id: abdominal_pain,      label: "Stomach pain"}
+      - {id: back_pain,           label: "Back pain"}
+      - {id: joint_pain,          label: "Joint pain"}
+      - {id: body_ache,           label: "Whole body ache"}
+      - {id: muscle_cramps,       label: "Muscle cramps"}
+      - {id: ear_pain,            label: "Ear pain"}
+      - {id: burning_urination,   label: "Burning while urinating"}
+    red_flags:
+      - {id: cold_sweat,            label: "Cold sweat with chest pain?"}
+      - {id: shortness_of_breath,   label: "Difficulty breathing?"}
+      - {id: altered_consciousness, label: "Drowsy / confused?"}
+      - {id: facial_droop,          label: "Face drooping on one side?"}
+      - {id: vision_problems,       label: "Vision problems with headache?"}
+
+  # ----------------------------------------------------------------------- 5
+  skin:
+    icon: "🩹"
+    label: "Skin problem"
+    label_translations:
+      hi: "त्वचा की समस्या"
+    voice_keywords: [skin, twacha, chamda, rash, daag, patch, swelling, sujan, daane, phoda]
+    auto_open_camera: true
+    primary_chips:
+      - {id: skin_rash,           label: "Rash on skin"}
+      - {id: hypopigmented_patch, label: "Pale / white patch"}
+      - {id: skin_ulcer,          label: "Open ulcer / sore"}
+      - {id: swelling,            label: "Swelling"}
+      - {id: loss_of_sensation,   label: "Numbness in patch"}
+      - {id: numbness_patch,      label: "Cannot feel touch on patch"}
+      - {id: fever,               label: "Fever along with this"}
+    red_flags:
+      - {id: high_fever,          label: "High fever with skin problem?"}
+      - {id: loss_of_sensation,   label: "Lost feeling in the patch?"}
+      - {id: spreading_redness,   label: "Red streaks spreading on skin?"}
+      - {id: skin_ulcer,          label: "Deep open ulcer that won't heal?"}
+
+  # ----------------------------------------------------------------------- 6
+  neuro:
+    icon: "🧠"
+    label: "Weakness / consciousness"
+    label_translations:
+      hi: "कमज़ोरी / बेहोशी"
+      od: "ଦୁର୍ବଳତା / ବେହୋସ"
+      bn: "দুর্বলতা / অজ্ঞান"
+    voice_keywords: [weakness, kamjori, kamzori, durbalata, faint, chakkar, dizzy, behos, paralysis, lakwa, falij]
+    primary_chips:
+      - {id: weakness,              label: "General weakness"}
+      - {id: fatigue,               label: "Tired all the time"}
+      - {id: dizziness,             label: "Dizzy / spinning"}
+      - {id: facial_droop,          label: "Face drooping on one side"}
+      - {id: arm_weakness,          label: "Arm or leg weakness"}
+      - {id: slurred_speech,        label: "Slurred / unclear speech"}
+      - {id: altered_consciousness, label: "Drowsy / not responding"}
+      - {id: seizure,               label: "Seizure / fits"}
+      - {id: numbness_patch,        label: "Numbness somewhere"}
+      - {id: syncope,               label: "Fainted / passed out"}
+      - {id: vision_problems,       label: "Vision problems"}
+      - {id: severe_headache,       label: "Severe headache"}
+    red_flags:
+      - {id: facial_droop,          label: "F.A.S.T: Face drooping?"}
+      - {id: arm_weakness,          label: "F.A.S.T: Arm weakness?"}
+      - {id: slurred_speech,        label: "F.A.S.T: Slurred speech?"}
+      - {id: altered_consciousness, label: "Confused or unresponsive?"}
+      - {id: seizure_active,        label: "Currently seizing?"}
+
+  # ----------------------------------------------------------------------- 7
+  maternal_child:
+    icon: "🤰"
+    label: "Pregnancy / child issue"
+    label_translations:
+      hi: "गर्भावस्था / बच्चे की समस्या"
+      od: "ଗର୍ଭାବସ୍ଥା / ଶିଶୁ ସମସ୍ୟା"
+      bn: "গর্ভাবস্থা / শিশুর সমস্যা"
+    voice_keywords: [pregnant, garbh, garbhini, baby, shishu, bachcha, newborn, jaundice, peeli, kamala]
+    ask_about_child_age: true
+    primary_chips:
+      - {id: yellow_skin_newborn,   label: "Newborn yellow skin / eyes"}
+      - {id: poor_feeding,          label: "Baby not feeding well"}
+      - {id: lethargy_infant,       label: "Baby very sleepy / floppy"}
+      - {id: fast_breathing,        label: "Fast / difficult breathing (child)"}
+      - {id: chest_indrawing,       label: "Chest sucking in (child)"}
+      - {id: fever,                 label: "Fever in child"}
+      - {id: diarrhea,              label: "Loose motions in child"}
+      - {id: vomiting,              label: "Vomiting (child)"}
+      - {id: vaginal_bleeding,      label: "Vaginal bleeding (pregnant)"}
+      - {id: severe_abdominal_pain, label: "Severe stomach pain (pregnant)"}
+      - {id: severe_headache,       label: "Severe headache (pregnant)"}
+      - {id: vision_problems,       label: "Blurred vision (pregnant)"}
+      - {id: swelling,              label: "Swelling of feet/face (pregnant)"}
+    red_flags:
+      - {id: lethargy_infant,   label: "Baby unresponsive / floppy?"}
+      - {id: vaginal_bleeding,  label: "Heavy bleeding (pregnant)?"}
+      - {id: seizure,           label: "Seizure (pregnant)?"}
+      - {id: chest_indrawing,   label: "Severe breathing trouble (child)?"}
+      - {id: cant_feed,         label: "Baby cannot feed at all?"}
+
+  # ----------------------------------------------------------------------- 8
+  injury_bite:
+    icon: "🐍"
+    label: "Injury / bite"
+    label_translations:
+      hi: "चोट / काटना"
+      od: "ଆଘାତ / କାମୁଡ଼ିବା"
+      bn: "আঘাত / কামড়"
+    voice_keywords: [bite, katna, kamure, snake, saanp, sapa, dog, kutta, injury, chot, accident]
+    primary_chips:
+      - {id: bite_mark,             label: "Visible bite mark"}
+      - {id: snake_bite,            label: "Snake bite"}
+      - {id: dog_bite,              label: "Dog / animal bite"}
+      - {id: wound,                 label: "Cut / wound"}
+      - {id: swelling,              label: "Swelling at bite/wound"}
+      - {id: bleeding,              label: "Bleeding"}
+      - {id: vomiting,              label: "Vomiting after bite"}
+      - {id: bleeding_gums,         label: "Bleeding from gums"}
+      - {id: dark_urine,            label: "Dark / cola-coloured urine"}
+      - {id: difficulty_swallowing, label: "Cannot swallow properly"}
+      - {id: drooping_eyelids,      label: "Eyelids drooping"}
+      - {id: shortness_of_breath,   label: "Difficulty breathing"}
+    red_flags:
+      - {id: snake_bite,            label: "Confirmed snake bite?"}
+      - {id: altered_consciousness, label: "Drowsy or unresponsive?"}
+      - {id: shortness_of_breath,   label: "Trouble breathing?"}
+      - {id: bleeding_gums,         label: "Bleeding from gums/nose?"}
+      - {id: dark_urine,            label: "Cola-coloured urine?"}
+
+
+# =============================================================================
+# UI FLOW METADATA — for the Flutter app
+# =============================================================================
+
+ui_flow:
+  stage_1_complaints:
+    title: "What is the main problem?"
+    grid_columns: 2
+    show_voice_button: true
+
+  stage_2_chips:
+    title: "Tap all that apply"
+    multi_select: true
+    show_voice_button: true
+
+  stage_3_red_flags:
+    title: "Quick safety check"
+    layout: "yes_no_buttons"
+    one_question_per_screen: true
+    answer_default: "No"
+
+  stage_4_demographics:
+    title: "Patient details"
+    fields:
+      - {id: age,              type: slider, min: 0, max: 100, default: 30}
+      - {id: sex,              type: radio,  options: [Female, Male]}
+      - {id: has_diabetes,     type: toggle, default: false, label: "Known diabetes (sugar)?"}
+      - {id: has_hypertension, type: toggle, default: false, label: "Known high BP?"}
+      - {id: is_pregnant,      type: toggle, default: false, conditional: "sex==Female AND age>=12 AND age<=55"}
+
+  stage_5_vitals:
+    title: "Vitals (skip if not measured)"
+    optional: true
+    fields:
+      - {id: temp_c,         type: number, unit: "°C",   default_normal: 37.0}
+      - {id: pulse_bpm,      type: number, unit: "bpm",  default_normal: 80}
+      - {id: sbp_mmhg,       type: number, unit: "mmHg", default_normal: 120}
+      - {id: dbp_mmhg,       type: number, unit: "mmHg", default_normal: 80}
+      - {id: spo2_pct,       type: number, unit: "%",    default_normal: 98}
+      - {id: resp_rate,      type: number, unit: "/min", default_normal: 16}
+      - {id: hb_gdl,         type: number, unit: "g/dL", default_normal: 13, optional: true}
+      - {id: random_glucose, type: number, unit: "mg/dL", default_normal: 100, optional: true}
+    bluetooth_devices: [pulse_oximeter, bp_monitor, glucometer, thermometer]
+
+  stage_6_review:
+    title: "Confirm patient details"
+    auto_summary: true
+
+  stage_7_result:
+    show_top3_diseases: true
+    show_triage_color: true
+    show_guidance_card: true
+    actions: [save_patient, share_whatsapp, teleconsult_doctor, print_summary]
+
+
+# =============================================================================
+# RED-FLAG OVERRIDES (post-process model output for safety)
+# =============================================================================
+red_flag_overrides:
+  force_emergency:
+    - altered_consciousness
+    - seizure
+    - seizure_active
+    - facial_droop
+    - arm_weakness
+    - slurred_speech
+    - crushing_chest_pain
+    - cold_sweat
+    - chest_indrawing
+    - cyanosis
+    - lethargy_infant
+    - vaginal_bleeding
+    - severe_dehydration
+    - bleeding_gums
+    - dark_urine
+    - snake_bite
+    - cant_feed
+    - spo2_low
+  force_urgent_minimum:
+    - bloody_diarrhea
+    - dehydration_signs
+    - jaundice
+    - high_fever
+    - shortness_of_breath
+    - vision_problems
+    - neck_stiffness
+    - loss_of_sensation
+    - severe_headache
+    - severe_abdominal_pain

@@ -1,0 +1,54 @@
+{
+  "n_train": 34999,
+  "n_val": 7501,
+  "n_test": 7500,
+  "n_features": 85,
+  "disease_model": {
+    "classes": [
+      "acute_diarrhea",
+      "acute_mi",
+      "chikungunya",
+      "cholera",
+      "copd_exacerbation",
+      "dengue",
+      "filariasis",
+      "gastritis",
+      "heat_stroke",
+      "hypertension_uncontrolled",
+      "iron_deficiency_anemia",
+      "japanese_encephalitis",
+      "leprosy",
+      "malaria",
+      "migraine",
+      "neonatal_jaundice",
+      "pneumonia",
+      "scrub_typhus",
+      "severe_dehydration_child",
+      "severe_pneumonia_child",
+      "sickle_cell_crisis",
+      "snakebite",
+      "stroke",
+      "tuberculosis",
+      "type2_diabetes_uncontrolled",
+      "typhoid",
+      "uti",
+      "viral_fever_uri"
+    ],
+    "n_classes": 28,
+    "test_top1_accuracy": 0.9937,
+    "test_top3_accuracy": 0.9999,
+    "test_weighted_f1": 0.9937,
+    "best_iteration": 65
+  },
+  "triage_model": {
+    "classes": [
+      "emergency",
+      "normal",
+      "urgent"
+    ],
+    "test_accuracy": 0.9601,
+    "test_weighted_f1": 0.9601,
+    "emergency_recall": 0.9869,
+    "best_iteration": 208
+  }
+}
